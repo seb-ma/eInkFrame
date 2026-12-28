@@ -10,7 +10,7 @@ It is done with a Raspberry Pi, a 7.8" e-ink screen, a capacitive touch sensor, 
 
 This project is fully functional.
 
-The MagicMirror² software described here is no longer maintained. The hardware is still in use, with another software.
+The MagicMirror² software described here is no longer maintained. The hardware is still in use, with another software: [eink-frame-ha](https://github.com/seb-ma/eink-frame-ha), which displays a Home Assistant dashboard.
 
 Some improvements can be done (see [MagicMirror² Installation](software.md#Disclaimer)) and more features may be added in the future (see below).
 
