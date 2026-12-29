@@ -474,10 +474,10 @@
         e9409faf-89d2-4137-a6c9-cee0fd04473f
       )
     )
-    (model "${KICAD6_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x20_P2.54mm_Vertical.step"
-      (offset (xyz 23.4 24.1 9.5))
+    (model "${KIPRJMOD}/lib/3dmodels/it8951_hat_b.step"
+      (offset (xyz 28.125 -32.63 0))
       (scale (xyz 1 1 1))
-      (rotate (xyz 0 180 0))
+      (rotate (xyz 0 0 180))
     )
   )
 
@@ -1543,6 +1543,11 @@
       (scale (xyz 1 1 1))
       (rotate (xyz 0 180 90))
     )
+    (model "${KIPRJMOD}/lib/3dmodels/adafruit_mpr121.step"
+      (offset (xyz 0 0 0))
+      (scale (xyz 1 1 1))
+      (rotate (xyz 0 0 0))
+    )
   )
 
   (footprint "eInkFrame:CJMCU-680 HAT (Socket)" (layer "F.Cu")
@@ -1764,6 +1769,7 @@
     (property "Size" "127.6(H) * 173.8(V)")
     (property "Web" "https://www.waveshare.com/wiki/7.8inch_e-Paper_HAT")
     (path "/d84c3443-d177-4961-8212-a65a36236dda")
+    (attr exclude_from_pos_files)
     (fp_text reference "E2" (at 0 0.5 unlocked) (layer "B.Fab")
       (effects (font (size 1 1) (thickness 0.15)) (justify mirror))
       (tstamp f5606941-8121-4555-8e0f-9624fa3fe22e)
@@ -1792,6 +1798,11 @@
           (xy 179.8 25.915)
         )
       )
+    )
+    (model "${KIPRJMOD}/lib/3dmodels/epd_frame.step"
+      (offset (xyz 0 0 -1.6))
+      (scale (xyz 1 1 1))
+      (rotate (xyz 180 0 0))
     )
   )
 

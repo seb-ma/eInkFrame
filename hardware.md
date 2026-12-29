@@ -20,6 +20,10 @@ The KiCad project is located in [pcb](pcb/) folder.
 
 ![pcb-3d](images/d-pcb-3d.png)
 
+The 3D models of the IT8951 HAT, the MPR121 breakout and the framed display are simplified ones, in [pcb/lib/3dmodels](pcb/lib/3dmodels/). The framed display hides the board, so the 3D viewer only shows it when the footprints excluded from position files are displayed.
+
+The other models in `pcb/lib/vendors/` (terminals, standoffs, inserts) are downloaded from the manufacturers and are not part of this repository.
+
 ## BOM
 
 Approximate price: 430€ (in 2022)
